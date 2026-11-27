@@ -1,0 +1,33 @@
+# Secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated output from the assistant (--save auto)
+blog_output.*
+email_output.*
+code_output.*
+social_output.*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
