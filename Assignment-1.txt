@@ -1,0 +1,168 @@
+Assignment-1
+
+1.  Explain tokens, context windows, inference, and hallucinations.
+
+Tokens: A token is a unit of text processed by a language model. It may
+be a complete word, part of a word, punctuation mark, or character. For
+example, a sentence is divided into smaller units before the model
+processes it. Token counts affect processing limits and usage costs.
+
+Context Window: A context window is the maximum number of tokens a model
+can consider at one time. It can include the prompt, instructions,
+conversation history, supplied documents, and generated response. A
+larger context window allows the model to work with longer inputs.
+
+Inference: Inference is the process of using a trained AI model to
+generate an answer or prediction from new input. For example, when a
+user asks a question, the model processes the prompt and generates a
+response using its learned parameters.
+
+Hallucinations: A hallucination occurs when an AI model produces false,
+misleading, or unsupported information that may sound correct.
+Hallucinations can occur because of incomplete information, unclear
+prompts, or the model generating likely text without verifying facts.
+They can be reduced by providing context and checking important answers
+against reliable sources.
+
+2.  Write prompts for summarization, extraction, classification, and
+    question answering.
+
+Summarization: Prompt: “Summarize the given passage in about 100 words.
+Include the main ideas and important facts. Use simple English and avoid
+unnecessary details.” Purpose: Converts lengthy text into a shorter
+version while retaining its main points.
+
+Information Extraction: Prompt: “Extract the name, age, city, and
+occupation from the following text. Return the result in JSON format.
+Use null for any missing information.” Purpose: Identifies specific
+information from unstructured text.
+
+Classification: Prompt: “Classify the following customer review as
+Positive, Negative, or Neutral. Give one short reason for the selected
+category.” Purpose: Assigns text or data to predefined categories.
+
+Question Answering: Prompt: “Answer the question using only the
+information in the given passage. If the answer is not available,
+respond with ‘Information not available.’” Purpose: Generates an answer
+based on supplied information and reduces unsupported responses.
+
+3.  Compare basic prompts with improved prompts on ten examples.
+
+A basic prompt gives a general instruction. An improved prompt provides
+clear details, context, constraints, and an expected output format.
+
+1.  Summarization Basic: “Summarize AI.” Improved: “Summarize Artificial
+    Intelligence in 100 words. Include its definition and applications.
+    Use simple English and bullet points.”
+
+2.  Explanation Basic: “Explain Machine Learning.” Improved: “Explain
+    Machine Learning for a beginner. Describe its three main types and
+    give one real-world example of each.”
+
+3.  Information Extraction Basic: “Extract information from this text.”
+    Improved: “Extract the name, age, and city from the text. Return the
+    result in JSON format and use null for missing fields.”
+
+4.  Classification Basic: “Classify this review.” Improved: “Classify
+    the review as Positive, Negative, or Neutral. Give one short reason
+    and do not use other categories.”
+
+5.  Question Answering Basic: “What is Python?” Improved: “Explain
+    Python in five bullet points. Include its definition, features, and
+    applications. Use simple language.”
+
+6.  Code Generation Basic: “Write a Python program.” Improved: “Write a
+    Python program to find the factorial of a number using recursion.
+    Include comments and sample output.”
+
+7.  Translation Basic: “Translate this into Hindi.” Improved: “Translate
+    the given English paragraph into simple, natural Hindi. Preserve the
+    original meaning and do not add information.”
+
+8.  Comparison Basic: “Compare Java and Python.” Improved: “Compare Java
+    and Python in a table using syntax, performance, applications, and
+    learning difficulty.”
+
+9.  Email Generation Basic: “Write an email to my teacher.” Improved:
+    “Write a polite email requesting two days of leave due to illness.
+    Include a subject and respectful closing. Keep it under 120 words.”
+
+10. Question Generation Basic: “Generate DBMS questions.” Improved:
+    “Generate 10 DBMS viva questions for diploma students on
+    normalization, SQL, keys, transactions, and indexing. Include short
+    answers.”
+
+Conclusion: Improved prompts reduce ambiguity and help the AI produce
+more relevant, consistent, and well-structured responses.
+
+4.  Record correctness and instruction-following errors.
+
+Correctness errors: Correctness errors occur when an AI response
+contains incorrect facts, calculations, explanations, or code. For
+example, giving the wrong inventor of Python is a factual error.
+
+Instruction-following errors: These occur when the AI does not follow
+the requirements in the prompt. Examples include giving eight points
+instead of five, exceeding a word limit, returning paragraphs instead of
+JSON, or using Java when Python was requested.
+
+Evaluation record: - Summarization: A key point may be omitted
+(correctness); the word limit may be exceeded (instruction-following). -
+Explanation: An example may be incorrect (correctness); complex language
+may be used despite a simple-language instruction. - Extraction: An age
+may be extracted incorrectly (correctness); the output may not be valid
+JSON. - Classification: The wrong category may be selected
+(correctness); an unapproved category may be added. - Code generation:
+The program may contain faulty logic (correctness); sample output may be
+missing. - Translation: The meaning may be changed (correctness); extra
+information may be added. - Comparison: A comparison claim may be
+inaccurate (correctness); a requested criterion may be omitted. - Email
+generation: Incorrect details may be included (correctness); the word
+limit may be exceeded. - Question generation: An answer may be wrong
+(correctness); fewer questions than requested may be produced.
+
+Useful evaluation formulas: Correctness Rate = (Number of correct
+answers / Total answers) x 100 Instruction-Following Rate =
+(Instructions followed / Total instructions checked) x 100 Error Rate =
+(Number of errors / Total checks) x 100
+
+Example: If 8 out of 10 answers are correct, the correctness rate is
+80%. If 9 out of 10 instructions are followed, the instruction-following
+rate is 90%.
+
+Conclusion: Record actual model outputs and compare them with a
+checklist of factual requirements and prompt instructions. This helps
+identify errors and improve prompts.
+
+5.  Explain the difference between prompting, RAG, and fine-tuning.
+
+Prompting: Prompting means giving instructions, questions, examples, or
+context to a model to guide its response. It does not change the model’s
+trained parameters. Example: asking an AI to explain Python loops using
+simple examples. It is easy and flexible, but results depend on prompt
+quality and available context.
+
+RAG (Retrieval-Augmented Generation): RAG combines information retrieval
+with text generation. It searches external sources, such as documents or
+databases, retrieves relevant information, and provides it to the model
+to help generate an answer. Example: a college chatbot retrieves the
+college attendance policy before answering a student’s question. RAG is
+useful for document-based and updated information, but depends on the
+quality of retrieved content.
+
+Fine-Tuning: Fine-tuning is the process of training a pretrained model
+further on a task-specific or domain-specific dataset. It changes the
+model’s parameters and adapts its behaviour for particular tasks.
+Example: further training a model on carefully prepared customer-support
+examples to improve its responses. Fine-tuning requires suitable data,
+computing resources, and additional training.
+
+Comparison: - Prompting: Changes the instructions given to the model;
+model parameters remain unchanged. - RAG: Supplies relevant external
+information at response time; model parameters generally remain
+unchanged. - Fine-tuning: Further trains the model using additional
+data; model parameters are updated.
+
+In short, prompting guides the model, RAG gives it relevant external
+information, and fine-tuning adapts the model through additional
+training.
